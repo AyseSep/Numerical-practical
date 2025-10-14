@@ -4,7 +4,7 @@ This is a markdown file.
 
 I like GitHub and you can find at this webpage: [GitHub](https://github.com/)
 
-I like cat too. Look at this one!
+I like cat too !
 
 ![A beautiful cat](./images/cat.jpeg)
 
@@ -37,4 +37,10 @@ ls -a
 # Colors
 
 <span style="color:tomato;font-weight:bold;
-">Important!</span>
+">Important!
+
+I like tomatoes
+
+</span>
+
+
